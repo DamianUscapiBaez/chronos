@@ -79,17 +79,9 @@ namespace presentation
 
             this.Close();
         }
-
         private void frmLogin_Load(object sender, EventArgs e)
         {
-            this.Region = Region.FromHrgn(
-       CreateRoundRectRgn(0, 0, this.Width, this.Height, 20, 20));
-
-            pnlTxtUserName.Region = Region.FromHrgn(
-                CreateRoundRectRgn(0, 0, pnlTxtUserName.Width +1, pnlTxtUserName.Height +1, 20, 20));
-
-            pnlTxtPassword.Region = Region.FromHrgn(
-                CreateRoundRectRgn(0, 0, pnlTxtPassword.Width + 1, pnlTxtPassword.Height + 1, 20, 20));
+            btnLogin.Region = Region.FromHrgn(CreateRoundRectRgn(0, 0, btnLogin.Width + 1, btnLogin.Height + 1, 10, 10));
         }
     }
 }
