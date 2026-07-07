@@ -8,9 +8,9 @@ using System.Windows.Forms;
 
 namespace presentation.Forms
 {
-    public partial class fmrAsis : Form
+    public partial class frmAttendance : Form
     {
-        public fmrAsis()
+        public frmAttendance()
         {
             InitializeComponent();
         }
